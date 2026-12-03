@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "5.1",
+    "chuong": 5,
+    "cau": 1,
+    "kind": "sai",
+    "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Có tất cả 5 loại ROM",
+      "b": "Là loại bộ nhớ khả biến",
+      "c": "Là nơi chứa các chương trình hệ thống (BIOS)",
+      "d": "Là nơi chứa các vi chương trình"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.2",
+    "chuong": 5,
+    "cau": 2,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Có thể dùng điện để xoá PROM",
+      "b": "PROM là loại ROM có thể xoá và ghi lại nhiều lần",
+      "c": "EPROM là loại ROM có thể xoá và ghi lại nhiều lần",
+      "d": "Có thể dùng điện để xoá EPROM"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.3",
+    "chuong": 5,
+    "cau": 3,
+    "kind": "sai",
+    "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Là loại bộ nhớ không khả biến",
+      "b": "Là nơi lưu giữ thông tin tạm thời",
+      "c": "Có hai loại RAM",
+      "d": "Là bộ nhớ đọc/ghi tuỳ ý"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.4",
+    "chuong": 5,
+    "cau": 4,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Là loại bộ nhớ không khả biến",
+      "b": "RAM là viết tắt của: Read Access Memory",
+      "c": "SRAM được chế tạo từ các tụ điện",
+      "d": "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.5",
+    "chuong": 5,
+    "cau": 5,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Được chế tạo từ mạch lật",
+      "b": "Được chế tạo từ transistor",
+      "c": "Được chế tạo từ diode",
+      "d": "Cả b và c"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.6",
+    "chuong": 5,
+    "cau": 6,
+    "kind": "sai",
+    "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "DRAM được chế tạo từ mạch lật",
+      "b": "DRAM được chế tạo từ tụ điện",
+      "c": "SRAM được chế tạo từ mạch lật",
+      "d": "SRAM không cần phải làm tươi"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.7",
+    "chuong": 5,
+    "cau": 7,
+    "kind": "dung",
+    "question": "Cho chip nhớ SRAM có dung lượng 64K x 4 bit, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Các đường địa chỉ là: A0 -> A15",
+      "b": "Các đường địa chỉ là: D0 -> D15",
+      "c": "Các đường dữ liệu là: A0 -> A3",
+      "d": "Các đường dữ liệu là: D1 -> D8"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.8",
+    "chuong": 5,
+    "cau": 8,
+    "kind": "sai",
+    "question": "Cho chip nhớ SRAM có dung lượng 16K x 8 bit, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Có 14 đường địa chỉ",
+      "b": "Có 8 đường dữ liệu",
+      "c": "Các đường địa chỉ là: A0 -> A13",
+      "d": "Các đường địa chỉ là: A0 -> A14"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.9",
+    "chuong": 5,
+    "cau": 9,
+    "kind": "sai",
+    "question": "Cho chip nhớ SRAM có các tín hiệu: A0 -> A13, D0 -> D15, RD, WE. Phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Dung lượng của chip là: 16K x 16 bit",
+      "b": "WE là tín hiệu điều khiển ghi dữ liệu",
+      "c": "RD là tín hiệu điều khiển ghi dữ liệu",
+      "d": "RD là tín hiệu điều khiển đọc dữ liệu"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.10",
+    "chuong": 5,
+    "cau": 10,
+    "kind": "dung",
+    "question": "Cho chip nhớ DRAM có các tín hiệu: A0 -> A7, D0 -> D7, RD, WE. Phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Dung lượng của chip là: 64K x 8 bit",
+      "b": "Dung lượng của chip là: 8K x 8 bit",
+      "c": "RD là tín hiệu điều khiển ghi dữ liệu",
+      "d": "WE là tín hiệu điều khiển đọc dữ liệu"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.11",
+    "chuong": 5,
+    "cau": 11,
+    "kind": "khac",
+    "question": "Xét về chức năng, hệ thống nhớ máy tính có thể có ở:",
+    "options": {
+      "a": "Bên trong bộ xử lý, RAM, đĩa từ",
+      "b": "Các thanh ghi, bộ nhớ trong, CD-ROM",
+      "c": "Các thanh ghi, ROM, băng từ",
+      "d": "Các thanh ghi, bộ nhớ trong, bộ nhớ ngoài"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.12",
+    "chuong": 5,
+    "cau": 12,
+    "kind": "khac",
+    "question": "Đối với hệ thống nhớ máy tính, có thể có các đơn vị truyền như sau:",
+    "options": {
+      "a": "Theo từ nhớ",
+      "b": "Theo khối nhớ",
+      "c": "Cả a và b đều đúng",
+      "d": "Cả a và b đều sai"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.13",
+    "chuong": 5,
+    "cau": 13,
+    "kind": "sai",
+    "question": "Xét về các phương pháp truy nhập trong hệ thống nhớ, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Truy nhập tuần tự đối với bộ nhớ cache",
+      "b": "Truy nhập liên kết đối với bộ nhớ cache",
+      "c": "Truy nhập ngẫu nhiên đối với bộ nhớ trong",
+      "d": "Truy nhập trực tiếp đối với đĩa từ"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.14",
+    "chuong": 5,
+    "cau": 14,
+    "kind": "khac",
+    "question": "Đối với hệ thống nhớ, có các kiểu vật lý như sau:",
+    "options": {
+      "a": "Bộ nhớ từ, RAM, bộ nhớ cache",
+      "b": "Bộ nhớ bán dẫn, bộ nhớ từ, bộ nhớ cache",
+      "c": "Bộ nhớ bán dẫn, bộ nhớ từ, bộ nhớ quang",
+      "d": "Bộ nhớ quang, bộ nhớ cache, bộ nhớ từ"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.15",
+    "chuong": 5,
+    "cau": 15,
+    "kind": "sai",
+    "question": "Đối với hệ thống nhớ máy tính, phát biểu nào sau đây không phải là đặc trưng vật lý:",
+    "options": {
+      "a": "Bộ nhớ khả biến",
+      "b": "Bộ nhớ không khả biến",
+      "c": "Bộ nhớ xoá được",
+      "d": "Bộ nhớ chỉ đọc"
+    },
+    "answer": "d",
+    "note": "Đáp án gốc d (chỉ đọc). Đặc trưng vật lý = khả biến/không khả biến, xoá được/không xoá được."
+  },
+  {
+    "id": "5.16",
+    "chuong": 5,
+    "cau": 16,
+    "kind": "sai",
+    "question": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Mức thanh ghi là mức trao đổi nhanh nhất",
+      "b": "Mức thanh ghi là mức trao đổi chậm nhất",
+      "c": "Mức cache được chia thành hai mức",
+      "d": "Mức cache là mức gần thanh ghi nhất"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.17",
+    "chuong": 5,
+    "cau": 17,
+    "kind": "dung",
+    "question": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Từ bộ nhớ cache đến bộ nhớ ngoài, tốc độ nhanh dần",
+      "b": "Từ thanh ghi đến bộ xử lý, tốc độ tăng dần",
+      "c": "Từ bộ nhớ ngoài đến thanh ghi, dung lượng giảm dần",
+      "d": "Từ bộ nhớ trong đến bộ nhớ cache, tần suất truy nhập giảm dần"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.18",
+    "chuong": 5,
+    "cau": 18,
+    "kind": "hinh",
+    "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+    "options": {
+      "a": "SRAM 4K x 8 bit",
+      "b": "DRAM 4K x 8 bit",
+      "c": "SRAM 2K x 8 bit",
+      "d": "DRAM 2K x 8 bit"
+    },
+    "answer": "a",
+    "image": "images/chuong5/c5_q18.png",
+    "mo_ta_hinh": "Chip nhớ: A0->A11, D0->D7, chân CS, RD, WR (không có RAS/CAS)"
+  },
+  {
+    "id": "5.19",
+    "chuong": 5,
+    "cau": 19,
+    "kind": "hinh",
+    "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+    "options": {
+      "a": "SRAM 8K x 16 bit",
+      "b": "DRAM 8K x 16 bit",
+      "c": "SRAM 64M x 16 bit",
+      "d": "DRAM 64M x 16 bit"
+    },
+    "answer": "d",
+    "image": "images/chuong5/c5_q19.png",
+    "mo_ta_hinh": "Chip nhớ: A0->A12, chân RAS, CAS, CS, D0->D15"
+  },
+  {
+    "id": "5.20",
+    "chuong": 5,
+    "cau": 20,
+    "kind": "sai",
+    "question": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Chứa các chương trình và dữ liệu dưới dạng thư viện",
+      "b": "Về nguyên tắc, người lập trình có thể can thiệp vào toàn bộ BNC",
+      "c": "Việc quản lý logic BNC tuỳ thuộc vào từng hệ điều hành",
+      "d": "Được đánh địa chỉ trực tiếp bởi bộ xử lý"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.21",
+    "chuong": 5,
+    "cau": 21,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Việc đánh địa chỉ cho BNC tuỳ thuộc vào từng hệ điều hành",
+      "b": "BNC do bộ xử lý đánh địa chỉ trực tiếp",
+      "c": "Có những loại máy tính không có BNC",
+      "d": "Các ngăn nhớ không tổ chức theo byte"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.22",
+    "chuong": 5,
+    "cau": 22,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Cache có thể được đặt trên cùng chip với CPU",
+      "b": "Bộ nhớ chính có tốc độ nhanh hơn cache",
+      "c": "Bộ nhớ cache được đặt giữa bộ nhớ chính và bộ nhớ ngoài",
+      "d": "Cache không được đặt trên cùng chip với CPU"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.23",
+    "chuong": 5,
+    "cau": 23,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Bộ nhớ ngoài nhận cả khối dữ liệu từ cache",
+      "b": "Truyền dữ liệu giữa CPU và cache theo đơn vị khối nhớ",
+      "c": "Truyền dữ liệu giữa CPU và cache theo đơn vị từ nhớ",
+      "d": "Khi cần, CPU nhận dữ liệu trực tiếp từ bộ nhớ chính"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.24",
+    "chuong": 5,
+    "cau": 24,
+    "kind": "khac",
+    "question": "Khi CPU truy nhập cache, có hai khả năng sau:",
+    "options": {
+      "a": "Trượt cache, trúng cache",
+      "b": "Sai cache, đúng cache",
+      "c": "Trên cache, dưới cache",
+      "d": "Trong cache, ngoài cache"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.25",
+    "chuong": 5,
+    "cau": 25,
+    "kind": "khac",
+    "question": "Cache hoạt động nhờ vào nguyên lý:",
+    "options": {
+      "a": "Nguyên lý hoạt động của máy tính",
+      "b": "Nguyên lý điều khiển ghi dữ liệu",
+      "c": "Nguyên lý điều khiển đọc dữ liệu",
+      "d": "Nguyên lý định vị tham số bộ nhớ"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.26",
+    "chuong": 5,
+    "cau": 26,
+    "kind": "sai",
+    "question": "Trong sự trao đổi giữa cache và bộ nhớ chính, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Bộ nhớ chính chia thành các block nhớ",
+      "b": "Cache chia thành các line nhớ",
+      "c": "Bộ nhớ chính chia thành các line nhớ",
+      "d": "Kích thước line bằng kích thước block"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.27",
+    "chuong": 5,
+    "cau": 27,
+    "kind": "khac",
+    "question": "Xét bộ nhớ cache, mỗi line được gắn thêm Tag là để:",
+    "options": {
+      "a": "Xác định block nào của bộ nhớ chính đang ở trong line",
+      "b": "Xác định cache có dung lượng bao nhiêu",
+      "c": "Xác định line có dung lượng bao nhiêu",
+      "d": "Xác định cache có bao nhiêu line"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.28",
+    "chuong": 5,
+    "cau": 28,
+    "kind": "khac",
+    "question": "Xét bộ nhớ cache, có các kỹ thuật ánh xạ địa chỉ sau đây:",
+    "options": {
+      "a": "Trực tiếp, liên kết hoàn toàn, liên kết tập hợp",
+      "b": "Liên kết hoàn toàn, liên kết phụ thuộc, gián tiếp",
+      "c": "Liên kết tập hợp, liên kết phần tử, gián tiếp",
+      "d": "Trực tiếp, liên kết phần tử, liên kết gián đoạn"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.29",
+    "chuong": 5,
+    "cau": 29,
+    "kind": "khac",
+    "question": "Trong kỹ thuật ánh xạ liên kết hoàn toàn, các trường địa chỉ là:",
+    "options": {
+      "a": "Tag + Word + Line",
+      "b": "Tag + Word",
+      "c": "Tag + Line + Word",
+      "d": "Tag + Line"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.30",
+    "chuong": 5,
+    "cau": 30,
+    "kind": "khac",
+    "question": "Trong kỹ thuật ánh xạ trực tiếp, các trường địa chỉ là:",
+    "options": {
+      "a": "Tag + Word + Line",
+      "b": "Tag + Word",
+      "c": "Tag + Line + Word",
+      "d": "Tag + Line"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.31",
+    "chuong": 5,
+    "cau": 31,
+    "kind": "khac",
+    "question": "Trong kỹ thuật ánh xạ liên kết tập hợp, các trường địa chỉ là:",
+    "options": {
+      "a": "Tag + Word + Set",
+      "b": "Tag + Word",
+      "c": "Tag + Set + Word",
+      "d": "Tag + Set"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.32",
+    "chuong": 5,
+    "cau": 32,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 8 byte, độ dài ngăn nhớ: 1 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "12 + 10 + 5",
+      "b": "13 + 10 + 4",
+      "c": "14 + 11 + 2",
+      "d": "14 + 10 + 3"
+    },
+    "answer": "d",
+    "note": "CẦN KIỂM TRA: đề ghi cache 64KB thì tính ra 11 + 13 + 3 (không có trong đáp án). Đáp án gốc d (14+10+3) chỉ đúng nếu cache = 8KB → nhiều khả năng đề in sai. Cứ khoanh d theo đáp án gốc."
+  },
+  {
+    "id": "5.33",
+    "chuong": 5,
+    "cau": 33,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 16 byte, độ dài ngăn nhớ: 2 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "11 + 13 + 3",
+      "b": "11 + 14 + 2",
+      "c": "12 + 13 + 4",
+      "d": "12 + 12 + 3"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.34",
+    "chuong": 5,
+    "cau": 34,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 64 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "11 + 11 + 5",
+      "b": "12 + 11 + 4",
+      "c": "12 + 12 + 3",
+      "d": "11 + 12 + 4"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.35",
+    "chuong": 5,
+    "cau": 35,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "13 + 11 + 2",
+      "b": "12 + 12 + 2",
+      "c": "24 + 4",
+      "d": "24 + 2"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.36",
+    "chuong": 5,
+    "cau": 36,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "13 + 11 + 2",
+      "b": "14 + 10 + 2",
+      "c": "23 + 3",
+      "d": "24 + 2"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.37",
+    "chuong": 5,
+    "cau": 37,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 1 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "13 + 10 + 4",
+      "b": "13 + 9 + 5",
+      "c": "14 + 9 + 4",
+      "d": "14 + 10 + 4"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.38",
+    "chuong": 5,
+    "cau": 38,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 2 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "12 + 12 + 4",
+      "b": "13 + 11 + 4",
+      "c": "14 + 10 + 4",
+      "d": "13 + 9 + 6"
+    },
+    "answer": "c",
+    "note": "Hai bảng đáp án lệch nhau: file dap_an_KTMT.pdf ghi c, bảng cuối file đề ghi a. Tính lại ra 14 + 10 + 4 = c → dùng c."
+  },
+  {
+    "id": "5.39",
+    "chuong": 5,
+    "cau": 39,
+    "kind": "tinh",
+    "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 128 byte, độ dài ngăn nhớ: 4 byte, set: 8 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+    "options": {
+      "a": "13 + 8 + 5",
+      "b": "13 + 7 + 6",
+      "c": "14 + 7 + 5",
+      "d": "14 + 8 + 6"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.40",
+    "chuong": 5,
+    "cau": 40,
+    "kind": "khac",
+    "question": "Xét kỹ thuật ánh xạ trực tiếp khi truy nhập cache, thứ tự tìm block trong cache được thực hiện dựa theo các trường trong địa chỉ do CPU phát ra như sau:",
+    "options": {
+      "a": "Line -> Tag -> Word",
+      "b": "Line -> Word -> Tag",
+      "c": "Tag -> Line -> Word",
+      "d": "Tag -> Word -> Line"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.41",
+    "chuong": 5,
+    "cau": 41,
+    "kind": "khac",
+    "question": "Đối với bộ nhớ cache, xét kỹ thuật ánh xạ liên kết tập hợp, thứ tự tìm block trong cache được thực hiện dựa theo các giá trị trong địa chỉ do CPU phát ra như sau:",
+    "options": {
+      "a": "Word -> Set -> Tag",
+      "b": "Set -> Word -> Tag",
+      "c": "Set -> Tag -> Word",
+      "d": "Word -> Tag -> Set"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.42",
+    "chuong": 5,
+    "cau": 42,
+    "kind": "dung",
+    "question": "Xét các thuật toán thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Không có thuật toán",
+      "b": "Ánh xạ trực tiếp không có thuật toán thay thế",
+      "c": "Hai ánh xạ liên kết (hoàn toàn và tập hợp) có 4 thuật toán",
+      "d": "Cả b và c đều đúng"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.43",
+    "chuong": 5,
+    "cau": 43,
+    "kind": "khac",
+    "question": "Đối với bộ nhớ cache, các thuật toán thay thế dữ liệu là:",
+    "options": {
+      "a": "Ngẫu nhiên, FIFO, LRU, LFU",
+      "b": "Ngẫu nhiên, LIFO, LRU, LFU",
+      "c": "Ngẫu nhiên, FIFO, LFU, LTU",
+      "d": "Ngẫu nhiên, LIFO, LTU, LVU"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.44",
+    "chuong": 5,
+    "cau": 44,
+    "kind": "sai",
+    "question": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Write through: ghi đồng thời vào cả cache và bộ nhớ chính",
+      "b": "Write back: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính",
+      "c": "Cả a và b đều sai",
+      "d": "Cả a và b đều đúng"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.45",
+    "chuong": 5,
+    "cau": 45,
+    "kind": "dung",
+    "question": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Write back: ghi đồng thời vào cả cache và bộ nhớ chính",
+      "b": "Write through: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính",
+      "c": "Cả a và b đều không đúng",
+      "d": "Cả a và b đều đúng"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.46",
+    "chuong": 5,
+    "cau": 46,
+    "kind": "dung",
+    "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "FIFO là TT thay đi block mới nhất trong các block hiện nay",
+      "b": "LRU là TT thay đi block có tần suất truy nhập ít nhất",
+      "c": "LFU là TT thay đi block truy nhập gần đây ít nhất",
+      "d": "Tất cả đều sai"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.47",
+    "chuong": 5,
+    "cau": 47,
+    "kind": "sai",
+    "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "FIFO là TT thay đi block cũ nhất trong các block hiện nay",
+      "b": "FIFO là TT thay đi block có tần suất truy nhập ít nhất",
+      "c": "LRU là TT thay đi block truy nhập gần đây ít nhất",
+      "d": "Random là TT thay đi block ngẫu nhiên"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.48",
+    "chuong": 5,
+    "cau": 48,
+    "kind": "dung",
+    "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "LIFO là TT thay đi block cũ nhất trong các block hiện nay",
+      "b": "LTU là TT thay đi block có tần suất truy nhập ít nhất",
+      "c": "LVU là TT thay đi block truy nhập gần đây ít nhất",
+      "d": "Tất cả đều sai"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.49",
+    "chuong": 5,
+    "cau": 49,
+    "kind": "sai",
+    "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "TT Random cho tỉ lệ cache hit thấp nhất",
+      "b": "TT LRU cho tỉ lệ cache hit cao nhất",
+      "c": "TT FIFO cho tỉ lệ cache hit cao nhất",
+      "d": "TT LFU cho tỉ lệ cache hit tương đối cao"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.50",
+    "chuong": 5,
+    "cau": 50,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+    "options": {
+      "a": "4K x 4 bit để có modul nhớ 8K x 4 bit",
+      "b": "8K x 4 bit để có modul nhớ 16K x 4 bit",
+      "c": "8K x 4 bit để có modul nhớ 8K x 8 bit",
+      "d": "4K x 4 bit để có modul nhớ 4K x 8 bit"
+    },
+    "answer": "c",
+    "image": "images/chuong5/c5_q50.png",
+    "mo_ta_hinh": "2 chip chung A0->A12, chung CS/RD/WR; một chip ra D0->D3, chip kia ra D4->D7"
+  },
+  {
+    "id": "5.51",
+    "chuong": 5,
+    "cau": 51,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+    "options": {
+      "a": "32K x 8 bit để có modul nhớ 32K x 16 bit",
+      "b": "16K x 8 bit để có modul nhớ 32K x 8 bit",
+      "c": "32K x 4 bit để có modul nhớ 32K x 8 bit",
+      "d": "16K x 16 bit để có modul nhớ 32K x 16 bit"
+    },
+    "answer": "a",
+    "image": "images/chuong5/c5_q51.png",
+    "mo_ta_hinh": "2 chip chung A0->A14, chung CS/RD/WR; một chip ra D0->D7, chip kia ra D8->D15"
+  },
+  {
+    "id": "5.52",
+    "chuong": 5,
+    "cau": 52,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+    "options": {
+      "a": "32K x 8 bit để có modul nhớ 32K x 16 bit",
+      "b": "16K x 4 bit để có modul nhớ 32K x 8 bit",
+      "c": "16K x 4 bit để có modul nhớ 16K x 16 bit",
+      "d": "32K x 4 bit để có modul nhớ 32K x 16 bit"
+    },
+    "answer": "c",
+    "image": "images/chuong5/c5_q52.png",
+    "mo_ta_hinh": "4 chip chung A0->A13, chung CS/RD/WR; mỗi chip ra 4 bit: D0->D3, D4->D7, D8->D11, D12->D15"
+  },
+  {
+    "id": "5.53",
+    "chuong": 5,
+    "cau": 53,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+    "options": {
+      "a": "4K x 4 bit để có modul nhớ 4K x 8 bit",
+      "b": "4K x 2 bit để có modul nhớ 4K x 8 bit",
+      "c": "8K x 4 bit để có modul nhớ 8K x 8 bit",
+      "d": "8K x 2 bit để có modul nhớ 16K x 2 bit"
+    },
+    "answer": "b",
+    "image": "images/chuong5/c5_q53.png",
+    "mo_ta_hinh": "4 chip chung A0->A11, chung CS/RD/WR; mỗi chip ra 2 bit (D0->D1 ... D6->D7)"
+  },
+  {
+    "id": "5.54",
+    "chuong": 5,
+    "cau": 54,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+    "options": {
+      "a": "2K x 4 bit để có modul nhớ 4K x 4 bit",
+      "b": "2K x 4 bit để có modul nhớ 4K x 8 bit",
+      "c": "2K x 4 bit để có modul nhớ 2K x 8 bit",
+      "d": "4K x 4 bit để có modul nhớ 8K x 4 bit"
+    },
+    "answer": "a",
+    "image": "images/chuong5/c5_q54.png",
+    "mo_ta_hinh": "2 chip chung A0->A10; A11 + CS vào bộ giải mã (Y0, Y1) chọn từng chip; dữ liệu chung D0->D3"
+  },
+  {
+    "id": "5.55",
+    "chuong": 5,
+    "cau": 55,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+    "options": {
+      "a": "32K x 8 bit để có modul nhớ 32K x 16 bit",
+      "b": "16K x 8 bit để có modul nhớ 32K x 8 bit",
+      "c": "32K x 8 bit để có modul nhớ 64K x 16 bit",
+      "d": "32K x 8 bit để có modul nhớ 64K x 8 bit"
+    },
+    "answer": "d",
+    "image": "images/chuong5/c5_q55.png",
+    "mo_ta_hinh": "2 chip chung A0->A14; A15 + CS vào bộ giải mã (Y0, Y1) chọn từng chip; dữ liệu chung (xem ảnh)"
+  },
+  {
+    "id": "5.56",
+    "chuong": 5,
+    "cau": 56,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+    "options": {
+      "a": "2K x 8 bit để có modul nhớ 8K x 8 bit",
+      "b": "2K x 4 bit để có modul nhớ 8K x 8 bit",
+      "c": "1K x 4 bit để có modul nhớ 4K x 4 bit",
+      "d": "1K x 4 bit để có modul nhớ 4K x 8 bit"
+    },
+    "answer": "c",
+    "image": "images/chuong5/c5_q56.png",
+    "mo_ta_hinh": "4 chip chung A0->A9; A10, A11 + CS vào bộ giải mã (Y0..Y3) chọn từng chip; dữ liệu chung D0->D3"
+  },
+  {
+    "id": "5.57",
+    "chuong": 5,
+    "cau": 57,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+    "options": {
+      "a": "4K x 8 bit để có modul nhớ 16K x 8 bit",
+      "b": "8K x 8 bit để có modul nhớ 32K x 8 bit",
+      "c": "8K x 8 bit để có modul nhớ 16K x 8 bit",
+      "d": "8K x 16 bit để có modul nhớ 16K x 16 bit"
+    },
+    "answer": "b",
+    "image": "images/chuong5/c5_q57.png",
+    "mo_ta_hinh": "4 chip chung A0->A12; A13, A14 + CS vào bộ giải mã (Y0..Y3) chọn từng chip; dữ liệu chung D0->D7"
+  },
+  {
+    "id": "5.58",
+    "chuong": 5,
+    "cau": 58,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+    "options": {
+      "a": "8K x 4 bit để có modul nhớ 16K x 8 bit",
+      "b": "8K x 4 bit để có modul nhớ 16K x 4 bit",
+      "c": "8K x 8 bit để có modul nhớ 16K x 8 bit",
+      "d": "8K x 8 bit để có modul nhớ 16K x 16 bit"
+    },
+    "answer": "a",
+    "image": "images/chuong5/c5_q58.png",
+    "mo_ta_hinh": "4 chip xếp 2x2, chung A0->A12; A13 + CS vào bộ giải mã (Y0, Y1); mỗi hàng 2 chip ra D0->D3 và D4->D7"
+  },
+  {
+    "id": "5.59",
+    "chuong": 5,
+    "cau": 59,
+    "kind": "hinh",
+    "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+    "options": {
+      "a": "4K x 4 bit để có modul nhớ 16K x 8 bit",
+      "b": "8K x 8 bit để có modul nhớ 8K x 16 bit",
+      "c": "8K x 8 bit để có modul nhớ 16K x 8 bit",
+      "d": "4K x 4 bit để có modul nhớ 8K x 8 bit"
+    },
+    "answer": "d",
+    "image": "images/chuong5/c5_q59.png",
+    "mo_ta_hinh": "4 chip xếp 2x2, chung A0->A11; A12 + CS vào bộ giải mã (Y0, Y1); mỗi hàng 2 chip ra D0->D3 và D4->D7"
+  },
+  {
+    "id": "5.60",
+    "chuong": 5,
+    "cau": 60,
+    "kind": "tinh",
+    "question": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+    "options": {
+      "a": "2^m x n bit",
+      "b": "2^n x m bit",
+      "c": "2^m x n byte",
+      "d": "2^n x m byte"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.61",
+    "chuong": 5,
+    "cau": 61,
+    "kind": "tinh",
+    "question": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+    "options": {
+      "a": "2^m x n bit",
+      "b": "2^(2n) x m bit",
+      "c": "2^(2m) x n bit",
+      "d": "2^n x m bit"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.62",
+    "chuong": 5,
+    "cau": 62,
+    "kind": "tinh",
+    "question": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+    "options": {
+      "a": "2^(2m) x n bit",
+      "b": "2^(2n) x m bit",
+      "c": "2^(2m) x n byte",
+      "d": "2^(2n) x m byte"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.63",
+    "chuong": 5,
+    "cau": 63,
+    "kind": "tinh",
+    "question": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+    "options": {
+      "a": "2^m x n bit",
+      "b": "2^(2n) x m bit",
+      "c": "2^(2m) x n bit",
+      "d": "2^n x m bit"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.64",
+    "chuong": 5,
+    "cau": 64,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ cache, xét nguyên lý định vị về thời gian, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Thông tin vừa truy nhập thì xác suất bé là sau đó nó sẽ được truy nhập lại",
+      "b": "Thông tin vừa truy nhập thì xác suất lớn là sau đó nó sẽ được truy nhập lại",
+      "c": "Thông tin vừa truy nhập thì sau đó chắc chắn nó sẽ không được truy nhập lại",
+      "d": "Thông tin vừa truy nhập thì chắc chắn là sau đó nó được truy nhập lại"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.65",
+    "chuong": 5,
+    "cau": 65,
+    "kind": "dung",
+    "question": "Đối với bộ nhớ cache, xét nguyên lý định vị về không gian, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Mục thông tin vừa truy nhập thì xác suất lớn là sau đó các mục lân cận được truy nhập",
+      "b": "Mục thông tin vừa truy nhập thì xác suất bé là sau đó các mục lân cận được truy nhập",
+      "c": "Mục thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận được truy nhập",
+      "d": "Thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận không được truy nhập"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.66",
+    "chuong": 5,
+    "cau": 66,
+    "kind": "dung",
+    "question": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Mỗi block có thể ánh xạ vào một line bất kỳ",
+      "b": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
+      "c": "Mỗi block chỉ được ánh xạ vào một line duy nhất",
+      "d": "Mỗi block chỉ được ánh xạ vào một trong bốn line xác định"
+    },
+    "answer": "c"
+  },
+  {
+    "id": "5.67",
+    "chuong": 5,
+    "cau": 67,
+    "kind": "sai",
+    "question": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Mỗi block không thể ánh xạ vào một line bất kỳ",
+      "b": "Mỗi block không thể ánh xạ vào một line bất kỳ trong tám line xác định",
+      "c": "Mỗi block chỉ được ánh xạ vào một line duy nhất",
+      "d": "Mỗi block chỉ được ánh xạ vào một trong hai line xác định"
+    },
+    "answer": "d"
+  },
+  {
+    "id": "5.68",
+    "chuong": 5,
+    "cau": 68,
+    "kind": "dung",
+    "question": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Mỗi block có thể ánh xạ vào một line bất kỳ",
+      "b": "Mỗi block có thể ánh xạ vào một line bất kỳ trong bốn line xác định",
+      "c": "Mỗi block chỉ được ánh xạ vào một line duy nhất",
+      "d": "Mỗi block chỉ được ánh xạ vào một trong mười sáu line xác định"
+    },
+    "answer": "a"
+  },
+  {
+    "id": "5.69",
+    "chuong": 5,
+    "cau": 69,
+    "kind": "sai",
+    "question": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Mỗi block có thể ánh xạ vào một line bất kỳ",
+      "b": "Mỗi block có thể ánh xạ vào một line bất kỳ trong tám line xác định",
+      "c": "Mỗi block không chỉ được ánh xạ vào một line duy nhất",
+      "d": "Mỗi block không chỉ được ánh xạ vào một trong bốn line xác định"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.70",
+    "chuong": 5,
+    "cau": 70,
+    "kind": "dung",
+    "question": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là đúng:",
+    "options": {
+      "a": "Mỗi block có thể ánh xạ vào một line bất kỳ",
+      "b": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
+      "c": "Mỗi block có thể ánh xạ vào một line duy nhất trong một tập line xác định",
+      "d": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
+    },
+    "answer": "b"
+  },
+  {
+    "id": "5.71",
+    "chuong": 5,
+    "cau": 71,
+    "kind": "sai",
+    "question": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là sai:",
+    "options": {
+      "a": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
+      "b": "Mỗi block không chỉ được ánh xạ vào một line duy nhất",
+      "c": "Mỗi block chỉ ánh xạ vào một line duy nhất trong một tập line xác định",
+      "d": "Mỗi block chỉ được ánh xạ duy nhất vào một tập line xác định"
+    },
+    "answer": "c"
+  }
+]
