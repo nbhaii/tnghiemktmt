@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn thi trắc nghiệm Kiến trúc máy tính</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" class="icon-btn" aria-label="Mở danh sách chương">☰</button>
+  <h1>Kiến trúc máy tính <span>ôn trắc nghiệm</span></h1>
+  <input id="search" type="search" placeholder="Tìm từ khóa, số câu (vd: 1.24), đáp án…" aria-label="Tìm kiếm">
+</header>
+
+<div class="layout">
+  <nav id="sidebar" aria-label="Danh sách chương"></nav>
+  <main>
+    <h2 id="chTitle"></h2>
+    <div class="toolbar">
+      <button id="modeBtn" class="btn">Chế độ tự kiểm tra: tắt</button>
+      <div class="seg" role="group" aria-label="Lọc">
+        <button data-filter="all" class="on">Tất cả</button>
+        <button data-filter="star">★ Quan trọng</button>
+        <button data-filter="review">⚑ Cần ôn lại</button>
+      </div>
+      <button id="expandBtn" class="btn ghost">Mở hết</button>
+      <button id="collapseBtn" class="btn ghost">Thu gọn hết</button>
+    </div>
+    <div id="content"></div>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
